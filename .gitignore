@@ -1,0 +1,8 @@
+src/task1/output/
+src/task2/output/
+src/task3/output/
+src/task4/output/
+src/task5_bonus/output/
+*.o
+*.out
+*.zip
